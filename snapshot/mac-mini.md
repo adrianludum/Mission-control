@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-11-30T15:53:27Z*
+*Generated: 2026-11-30T16:53:35Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,18 +332,18 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-11-30T14:53:25Z — reporter: snapshot 2026-11-30T14:53:19Z |
+| Last commit | 2026-11-30T15:53:33Z — reporter: snapshot 2026-11-30T15:53:27Z |
 
 ## new-ludum
 
 | Fact | Value |
 | --- | --- |
 | Branch | claude/loving-bohr-cgwdz0 |
-| Uncommitted | 9 |
+| Uncommitted | 8 |
 | Untracked | 10 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
-| Last commit | 2026-11-30T15:42:04Z — Timing app: pin Start all and Next piece at the bottom; piece numbers in the piece bar; one-line swaps box (D52) |
+| Last commit | 2026-11-30T16:35:13Z — Timing app: build |
 
 ## pdf-editor
 
