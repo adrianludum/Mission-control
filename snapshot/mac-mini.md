@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-11-30T11:52:55Z*
+*Generated: 2026-11-30T12:53:03Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,7 +332,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-11-30T10:52:53Z — reporter: snapshot 2026-11-30T10:52:48Z |
+| Last commit | 2026-11-30T11:53:01Z — reporter: snapshot 2026-11-30T11:52:55Z |
 
 ## new-ludum
 
@@ -343,7 +343,7 @@
 | Untracked | 10 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
-| Last commit | 2026-11-27T17:14:58Z — Timing app website: the Play app signing key fingerprints in assetlinks.json |
+| Last commit | 2026-11-30T12:30:43Z — Timing app: swaps on a piece not yet timed are no longer refused in a Ludum session (D37) |
 
 ## pdf-editor
 
