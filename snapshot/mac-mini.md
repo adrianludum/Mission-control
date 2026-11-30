@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-11-30T14:53:19Z*
+*Generated: 2026-11-30T15:53:27Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,7 +332,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-11-30T13:53:17Z — reporter: snapshot 2026-11-30T13:53:11Z |
+| Last commit | 2026-11-30T14:53:25Z — reporter: snapshot 2026-11-30T14:53:19Z |
 
 ## new-ludum
 
@@ -343,7 +343,7 @@
 | Untracked | 10 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
-| Last commit | 2026-11-30T14:18:03Z — Timing app: read crews as the website does and by their own id; tidy Ludum's empty copies on every send (D45) |
+| Last commit | 2026-11-30T15:42:04Z — Timing app: pin Start all and Next piece at the bottom; piece numbers in the piece bar; one-line swaps box (D52) |
 
 ## pdf-editor
 
