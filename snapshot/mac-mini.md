@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-11-30T12:53:03Z*
+*Generated: 2026-11-30T13:53:11Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,7 +332,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-11-30T11:53:01Z — reporter: snapshot 2026-11-30T11:52:55Z |
+| Last commit | 2026-11-30T12:53:09Z — reporter: snapshot 2026-11-30T12:53:03Z |
 
 ## new-ludum
 
@@ -343,7 +343,7 @@
 | Untracked | 10 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
-| Last commit | 2026-11-30T12:30:43Z — Timing app: swaps on a piece not yet timed are no longer refused in a Ludum session (D37) |
+| Last commit | 2026-11-30T13:50:30Z — Timing app: timing ends swap mode; times go even if Ludum is slow with its copies; log what the app read (D43, D44) |
 
 ## pdf-editor
 
