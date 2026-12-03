@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-03T12:03:15Z*
+*Generated: 2026-12-03T13:03:23Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,18 +332,18 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-03T11:03:13Z — reporter: snapshot 2026-12-03T11:03:07Z |
+| Last commit | 2026-12-03T12:03:21Z — reporter: snapshot 2026-12-03T12:03:15Z |
 
 ## new-ludum
 
 | Fact | Value |
 | --- | --- |
-| Branch | claude/bold-heisenberg-t499mt |
+| Branch | main |
 | Uncommitted | 7 |
-| Untracked | 11 |
+| Untracked | 12 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
-| Last commit | 2026-12-03T10:27:16Z — Timing app: build 11 |
+| Last commit | 2026-12-03T12:31:09Z — Timing app: build 12 |
 
 ## pdf-editor
 
