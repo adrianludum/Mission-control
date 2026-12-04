@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-04T11:06:13Z*
+*Generated: 2026-12-04T12:06:21Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -31,11 +31,11 @@
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 7 |
-| Untracked | 5 |
-| Unpushed | main: no upstream |
-| Remote | NONE CONFIGURED |
-| Last commit | 2026-12-04T09:35:15Z — Float build 17: App Store resubmission; Android tools for Flutter 3.50 |
+| Uncommitted | 0 |
+| Untracked | 0 |
+| Unpushed | none |
+| Remote | origin (https://github.com/adrianludum/float.git) |
+| Last commit | 2026-12-04T11:50:56Z — Float in its own repository, split from training_status |
 
 ## HRR-Commentator-2026
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-04T10:06:11Z — reporter: snapshot 2026-12-04T10:06:05Z |
+| Last commit | 2026-12-04T11:06:19Z — reporter: snapshot 2026-12-04T11:06:13Z |
 
 ## new-ludum
 
@@ -428,7 +428,7 @@
 | --- | --- |
 | Branch | main |
 | Uncommitted | 0 |
-| Untracked | 4 |
+| Untracked | 3 |
 | Unpushed | float/web-copy: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
-| Last commit | 2026-12-04T09:35:15Z — Float build 17: App Store resubmission; Android tools for Flutter 3.50 |
+| Last commit | 2026-12-04T11:53:19Z — Move the Float app out to its own repository |
