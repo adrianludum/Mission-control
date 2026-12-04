@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-04T20:07:23Z*
+*Generated: 2026-12-04T21:07:30Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -343,14 +343,14 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-04T19:07:21Z — reporter: snapshot 2026-12-04T19:07:15Z |
+| Last commit | 2026-12-04T20:07:28Z — reporter: snapshot 2026-12-04T20:07:23Z |
 
 ## new-ludum
 
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 9 |
+| Uncommitted | 10 |
 | Untracked | 12 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
