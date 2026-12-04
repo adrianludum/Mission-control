@@ -1,8 +1,8 @@
 # Mac mini snapshot
-*Generated: 2026-12-04T09:05:55Z*
+*Generated: 2026-12-04T10:06:05Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
-*Repos found: 38*
+*Repos found: 39*
 
 ## BoatHub
 
@@ -25,6 +25,17 @@
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/the-chief.git) |
 | Last commit | 2026-06-12T11:29:16+01:00 — Sync: commit local changes |
+
+## Float
+
+| Fact | Value |
+| --- | --- |
+| Branch | main |
+| Uncommitted | 7 |
+| Untracked | 5 |
+| Unpushed | main: no upstream |
+| Remote | NONE CONFIGURED |
+| Last commit | 2026-12-04T09:35:15Z — Float build 17: App Store resubmission; Android tools for Flutter 3.50 |
 
 ## HRR-Commentator-2026
 
@@ -332,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-04T08:05:53Z — reporter: snapshot 2026-12-04T08:05:47Z |
+| Last commit | 2026-12-04T09:06:03Z — reporter: snapshot 2026-12-04T09:05:55Z |
 
 ## new-ludum
 
@@ -415,9 +426,9 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | release/float-17 |
-| Uncommitted | 3 |
+| Branch | main |
+| Uncommitted | 0 |
 | Untracked | 4 |
-| Unpushed | claude/kay-data-recovery-b4efa5: no upstream; float/web-copy: no upstream; release/float-17: no upstream |
+| Unpushed | float/web-copy: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
-| Last commit | 2026-11-11T09:54:58Z — Coach site: body mass from the latest check-in, hydration colour-coded |
+| Last commit | 2026-12-04T09:35:15Z — Float build 17: App Store resubmission; Android tools for Flutter 3.50 |
