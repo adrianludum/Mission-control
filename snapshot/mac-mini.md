@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-04T08:05:47Z*
+*Generated: 2026-12-04T09:05:55Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 38*
@@ -332,7 +332,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-04T07:05:45Z — reporter: snapshot 2026-12-04T07:05:39Z |
+| Last commit | 2026-12-04T08:05:53Z — reporter: snapshot 2026-12-04T08:05:47Z |
 
 ## new-ludum
 
@@ -415,9 +415,9 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | main |
-| Uncommitted | 0 |
+| Branch | release/float-17 |
+| Uncommitted | 3 |
 | Untracked | 4 |
-| Unpushed | claude/kay-data-recovery-b4efa5: no upstream; float/web-copy: no upstream |
+| Unpushed | claude/kay-data-recovery-b4efa5: no upstream; float/web-copy: no upstream; release/float-17: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
 | Last commit | 2026-11-11T09:54:58Z — Coach site: body mass from the latest check-in, hydration colour-coded |
