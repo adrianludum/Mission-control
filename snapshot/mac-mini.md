@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-09T08:20:35Z*
+*Generated: 2026-12-09T09:20:43Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-09T07:20:33Z — reporter: snapshot 2026-12-09T07:20:28Z |
+| Last commit | 2026-12-09T08:20:41Z — reporter: snapshot 2026-12-09T08:20:35Z |
 
 ## new-ludum
 
@@ -431,4 +431,4 @@
 | Untracked | 3 |
 | Unpushed | float/web-copy: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
-| Last commit | 2026-12-04T11:53:19Z — Move the Float app out to its own repository |
+| Last commit | 2026-12-09T08:24:12Z — Join page: Float is in the stores, drop the TestFlight note |
