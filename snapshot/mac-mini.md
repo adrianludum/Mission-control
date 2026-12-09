@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-09T11:20:59Z*
+*Generated: 2026-12-09T12:21:07Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-09T10:20:57Z — reporter: snapshot 2026-12-09T10:20:50Z |
+| Last commit | 2026-12-09T11:21:05Z — reporter: snapshot 2026-12-09T11:20:59Z |
 
 ## new-ludum
 
@@ -431,4 +431,4 @@
 | Untracked | 3 |
 | Unpushed | float/web-copy: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
-| Last commit | 2026-12-09T08:24:12Z — Join page: Float is in the stores, drop the TestFlight note |
+| Last commit | 2026-12-09T12:06:53Z — Admin: change a pending coach invite's access before it's accepted |
