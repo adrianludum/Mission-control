@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-09T14:21:22Z*
+*Generated: 2026-12-09T15:21:29Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -272,12 +272,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | feature/phase-manual-send |
+| Branch | fix/send-respects-phase-id |
 | Uncommitted | 0 |
 | Untracked | 6 |
 | Unpushed | docs/session-2026-03-20: no upstream; feature/auto-scheduler-and-phase-improvements: 1 ahead; feature/phase-manual-send: no upstream |
 | Remote | origin (https://github.com/adrianludum/Campaign_CRM.git) |
-| Last commit | 2026-03-20T10:18:27Z — fix: send.js now respects phase_id — prevents cross-phase sends |
+| Last commit | 2026-12-09T15:08:33Z — fix: send.js now respects phase_id — prevents cross-phase sends |
 
 ## ludum-stopwatch
 
@@ -343,14 +343,14 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-09T13:21:20Z — reporter: snapshot 2026-12-09T13:21:14Z |
+| Last commit | 2026-12-09T14:21:27Z — reporter: snapshot 2026-12-09T14:21:22Z |
 
 ## new-ludum
 
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 10 |
+| Uncommitted | 18 |
 | Untracked | 12 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/new-ludum.git) |
