@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-10T15:52:02Z*
+*Generated: 2026-12-10T17:02:13Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -341,9 +341,9 @@
 | Branch | claude/mission-control-setup-wnn4tr |
 | Uncommitted | 0 |
 | Untracked | 1 |
-| Unpushed | claude/mission-control-setup-wnn4tr: 1 ahead |
+| Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-10T14:26:31Z — reporter: snapshot 2026-12-10T14:24:25Z |
+| Last commit | 2026-12-10T15:57:08Z — reporter: snapshot 2026-12-10T15:52:02Z |
 
 ## new-ludum
 
