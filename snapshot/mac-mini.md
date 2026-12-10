@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-10T11:23:59Z*
+*Generated: 2026-12-10T12:24:09Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -294,12 +294,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | main |
-| Uncommitted | 0 |
+| Branch | feature/stopwatch-live-store-links |
+| Uncommitted | 2 |
 | Untracked | 1 |
-| Unpushed | none |
+| Unpushed | feature/stopwatch-live-store-links: no upstream |
 | Remote | origin (https://github.com/adrianludum/ludum-website.git) |
-| Last commit | 2026-06-15T10:48:55+01:00 — Fix pricing page inconsistencies (annual discount + Telemetry card) |
+| Last commit | 2026-11-24T15:09:15+01:00 — Garmin privacy policy. |
 
 ## ludum-website/float-site
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-10T10:23:56Z — reporter: snapshot 2026-12-10T10:23:51Z |
+| Last commit | 2026-12-10T11:24:07Z — reporter: snapshot 2026-12-10T11:23:59Z |
 
 ## new-ludum
 
