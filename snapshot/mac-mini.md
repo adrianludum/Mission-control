@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-11T09:04:11Z*
+*Generated: 2026-12-11T10:04:19Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -295,11 +295,11 @@
 | Fact | Value |
 | --- | --- |
 | Branch | feature/stopwatch-live-store-links |
-| Uncommitted | 2 |
+| Uncommitted | 0 |
 | Untracked | 1 |
-| Unpushed | feature/stopwatch-live-store-links: no upstream |
+| Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/ludum-website.git) |
-| Last commit | 2026-11-24T15:09:15+01:00 — Garmin privacy policy. |
+| Last commit | 2026-12-11T09:51:06Z — Stopwatch page: App Store and Google Play buttons, launch wording |
 
 ## ludum-website/float-site
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-11T08:04:10Z — reporter: snapshot 2026-12-11T08:04:04Z |
+| Last commit | 2026-12-11T09:04:18Z — reporter: snapshot 2026-12-11T09:04:11Z |
 
 ## new-ludum
 
