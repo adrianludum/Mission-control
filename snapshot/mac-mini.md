@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-11T10:04:19Z*
+*Generated: 2026-12-11T11:04:27Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -294,12 +294,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | feature/stopwatch-live-store-links |
+| Branch | main |
 | Uncommitted | 0 |
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/ludum-website.git) |
-| Last commit | 2026-12-11T09:51:06Z — Stopwatch page: App Store and Google Play buttons, launch wording |
+| Last commit | 2026-12-11T09:51:24Z — Merge pull request #4 from adrianludum/feature/stopwatch-live-store-links |
 
 ## ludum-website/float-site
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-11T09:04:18Z — reporter: snapshot 2026-12-11T09:04:11Z |
+| Last commit | 2026-12-11T10:04:25Z — reporter: snapshot 2026-12-11T10:04:19Z |
 
 ## new-ludum
 
