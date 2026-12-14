@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-14T09:13:19Z*
+*Generated: 2026-12-14T10:13:27Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -273,7 +273,7 @@
 | Fact | Value |
 | --- | --- |
 | Branch | fix/send-respects-phase-id |
-| Uncommitted | 2 |
+| Uncommitted | 4 |
 | Untracked | 8 |
 | Unpushed | docs/session-2026-03-20: no upstream; feature/auto-scheduler-and-phase-improvements: 1 ahead; feature/phase-manual-send: no upstream |
 | Remote | origin (https://github.com/adrianludum/Campaign_CRM.git) |
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-14T08:13:17Z — reporter: snapshot 2026-12-14T08:13:12Z |
+| Last commit | 2026-12-14T09:13:25Z — reporter: snapshot 2026-12-14T09:13:19Z |
 
 ## new-ludum
 
