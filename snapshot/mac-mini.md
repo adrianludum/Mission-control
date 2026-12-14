@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-14T14:13:57Z*
+*Generated: 2026-12-14T15:14:05Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -285,7 +285,7 @@
 | --- | --- |
 | Branch | main |
 | Uncommitted | 4 |
-| Untracked | 4 |
+| Untracked | 5 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/ludum-stopwatch.git) |
 | Last commit | 2026-11-20T14:40:52Z — Add Stopwatch logo files (Hands mark, all brand colourways) |
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-14T13:13:55Z — reporter: snapshot 2026-12-14T13:13:49Z |
+| Last commit | 2026-12-14T14:14:03Z — reporter: snapshot 2026-12-14T14:13:57Z |
 
 ## new-ludum
 
