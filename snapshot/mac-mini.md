@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-17T14:23:25Z*
+*Generated: 2026-12-17T15:23:33Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -65,7 +65,7 @@
 | --- | --- |
 | Branch | main |
 | Uncommitted | 0 |
-| Untracked | 0 |
+| Untracked | 2 |
 | Unpushed | claude/user-types-dec-2026: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
 | Last commit | 2026-12-17T13:58:38Z — Merge pull request #2: the July email set-up (Decision 7.10 and the sender runbook) |
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-17T13:23:23Z — reporter: snapshot 2026-12-17T13:23:17Z |
+| Last commit | 2026-12-17T14:23:31Z — reporter: snapshot 2026-12-17T14:23:25Z |
 
 ## new-ludum
 
