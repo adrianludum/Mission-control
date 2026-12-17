@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-17T13:23:17Z*
+*Generated: 2026-12-17T14:23:25Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -64,11 +64,11 @@
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 1 |
-| Untracked | 1 |
-| Unpushed | main: 3 ahead |
+| Uncommitted | 0 |
+| Untracked | 0 |
+| Unpushed | claude/user-types-dec-2026: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-08-14T10:29:03+01:00 — docs: reconcile PRD / OPEN-QUESTIONS / NEXT-SESSION with deployed Phase 7 |
+| Last commit | 2026-12-17T13:58:38Z — Merge pull request #2: the July email set-up (Decision 7.10 and the sender runbook) |
 
 ## World Rowing Results
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-17T12:23:15Z — reporter: snapshot 2026-12-17T12:23:10Z |
+| Last commit | 2026-12-17T13:23:23Z — reporter: snapshot 2026-12-17T13:23:17Z |
 
 ## new-ludum
 
