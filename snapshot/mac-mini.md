@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-18T13:26:21Z*
+*Generated: 2026-12-18T14:26:29Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -66,9 +66,9 @@
 | Branch | main |
 | Uncommitted | 0 |
 | Untracked | 0 |
-| Unpushed | claude/design-staff: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
+| Unpushed | claude/design-pages: no upstream; claude/design-staff: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-12-18T09:47:02Z — Merge pull request #7 from adrianludum/claude/xero-waiting-list |
+| Last commit | 2026-12-18T14:06:24Z — Merge pull request #8 from adrianludum/claude/design-staff |
 
 ## World Rowing Results
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-18T12:26:20Z — reporter: snapshot 2026-12-18T12:26:13Z |
+| Last commit | 2026-12-18T13:26:28Z — reporter: snapshot 2026-12-18T13:26:21Z |
 
 ## new-ludum
 
