@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-18T08:25:42Z*
+*Generated: 2026-12-18T09:25:50Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -63,12 +63,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | main |
+| Branch | claude/xero-organisations |
 | Uncommitted | 0 |
 | Untracked | 0 |
-| Unpushed | claude/user-types-dec-2026: no upstream; claude/xero-import-fixes: no upstream |
+| Unpushed | claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-12-17T13:58:38Z — Merge pull request #2: the July email set-up (Decision 7.10 and the sender runbook) |
+| Last commit | 2026-12-18T09:22:24Z — Xero import: organisations for lump sums, and attaching unmatched gifts later |
 
 ## World Rowing Results
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-18T07:25:40Z — reporter: snapshot 2026-12-18T07:25:34Z |
+| Last commit | 2026-12-18T08:25:48Z — reporter: snapshot 2026-12-18T08:25:42Z |
 
 ## new-ludum
 
