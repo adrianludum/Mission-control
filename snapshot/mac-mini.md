@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-18T18:27:02Z*
+*Generated: 2026-12-18T19:27:10Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -63,12 +63,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | detached @ 4bd9d8e |
+| Branch | main |
 | Uncommitted | 0 |
 | Untracked | 0 |
 | Unpushed | claude/design-pages: no upstream; claude/design-staff: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-12-18T15:25:00Z — The Squad page, for the Coach and the Boathouse Manager |
+| Last commit | 2026-12-18T14:06:24Z — Merge pull request #8 from adrianludum/claude/design-staff |
 
 ## World Rowing Results
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-18T17:27:00Z — reporter: snapshot 2026-12-18T17:26:54Z |
+| Last commit | 2026-12-18T18:27:08Z — reporter: snapshot 2026-12-18T18:27:02Z |
 
 ## new-ludum
 
