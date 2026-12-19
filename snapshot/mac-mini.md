@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-19T08:28:52Z*
+*Generated: 2026-12-19T09:29:00Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -66,7 +66,7 @@
 | Branch | main |
 | Uncommitted | 0 |
 | Untracked | 0 |
-| Unpushed | claude/design-pages: no upstream; claude/design-staff: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
+| Unpushed | claude/design-finish: no upstream; claude/design-pages: no upstream; claude/design-staff: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
 | Last commit | 2026-12-18T22:14:49Z — Merge pull request #9 from adrianludum/claude/design-pages |
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-19T07:28:50Z — reporter: snapshot 2026-12-19T07:28:44Z |
+| Last commit | 2026-12-19T08:28:58Z — reporter: snapshot 2026-12-19T08:28:52Z |
 
 ## new-ludum
 
