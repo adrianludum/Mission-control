@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-20T10:32:15Z*
+*Generated: 2026-12-20T11:32:23Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -66,9 +66,9 @@
 | Branch | main |
 | Uncommitted | 0 |
 | Untracked | 0 |
-| Unpushed | claude/design-finish: no upstream; claude/design-pages: no upstream; claude/design-staff: no upstream; claude/recruit-tools: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
+| Unpushed | claude/design-finish: no upstream; claude/design-pages: no upstream; claude/design-staff: no upstream; claude/recruit-fixes: no upstream; claude/recruit-tools: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-12-19T15:31:11Z — Merge pull request #10 from adrianludum/claude/design-finish |
+| Last commit | 2026-12-20T11:27:00Z — Merge pull request #12 from adrianludum/claude/recruit-fixes |
 
 ## World Rowing Results
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-20T09:32:14Z — reporter: snapshot 2026-12-20T09:32:08Z |
+| Last commit | 2026-12-20T10:32:22Z — reporter: snapshot 2026-12-20T10:32:15Z |
 
 ## new-ludum
 
