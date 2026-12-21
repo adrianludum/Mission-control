@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-21T14:36:00Z*
+*Generated: 2026-12-21T15:36:08Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -66,9 +66,9 @@
 | Branch | main |
 | Uncommitted | 0 |
 | Untracked | 0 |
-| Unpushed | claude/crews-one-list: no upstream; claude/design-finish: no upstream; claude/design-pages: no upstream; claude/design-staff: no upstream; claude/public-pages: no upstream; claude/recruit-fixes: no upstream; claude/recruit-list-fixes: no upstream; claude/recruit-tools: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
+| Unpushed | claude/crews-one-list: no upstream; claude/design-finish: no upstream; claude/design-pages: no upstream; claude/design-staff: no upstream; claude/member-app: no upstream; claude/month-breakdown: no upstream; claude/public-pages: no upstream; claude/recruit-fixes: no upstream; claude/recruit-list-fixes: no upstream; claude/recruit-tools: no upstream; claude/user-types-dec-2026: no upstream; claude/xero-accounts-and-assign: no upstream; claude/xero-import-fixes: no upstream; claude/xero-organisations: no upstream; claude/xero-waiting-list: no upstream |
 | Remote | origin (https://github.com/adrianludum/ULBC-Salesforce.git) |
-| Last commit | 2026-12-21T14:08:40Z — Merge pull request #15 from adrianludum/claude/crews-one-list |
+| Last commit | 2026-12-21T15:01:59Z — Merge pull request #17 from adrianludum/claude/month-breakdown |
 
 ## World Rowing Results
 
@@ -272,12 +272,12 @@
 
 | Fact | Value |
 | --- | --- |
-| Branch | fix/send-respects-phase-id |
+| Branch | main |
 | Uncommitted | 2 |
 | Untracked | 10 |
 | Unpushed | docs/session-2026-03-20: no upstream; feature/auto-scheduler-and-phase-improvements: 1 ahead; feature/phase-manual-send: no upstream |
 | Remote | origin (https://github.com/adrianludum/Campaign_CRM.git) |
-| Last commit | 2026-12-14T13:39:03Z — fix: cron catches up overdue waves and enforces wave order |
+| Last commit | 2026-12-11T16:41:42Z — Merge pull request #13 from adrianludum/feat/bounced-stage |
 
 ## ludum-stopwatch
 
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-21T13:35:58Z — reporter: snapshot 2026-12-21T13:35:48Z |
+| Last commit | 2026-12-21T14:36:06Z — reporter: snapshot 2026-12-21T14:36:00Z |
 
 ## new-ludum
 
