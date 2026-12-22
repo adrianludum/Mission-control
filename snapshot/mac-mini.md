@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-22T12:38:56Z*
+*Generated: 2026-12-22T13:39:03Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-22T11:38:54Z — reporter: snapshot 2026-12-22T11:38:47Z |
+| Last commit | 2026-12-22T12:39:01Z — reporter: snapshot 2026-12-22T12:38:56Z |
 
 ## new-ludum
 
@@ -427,8 +427,8 @@
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 0 |
-| Untracked | 2 |
+| Uncommitted | 3 |
+| Untracked | 11 |
 | Unpushed | float/web-copy: no upstream |
 | Remote | origin (https://github.com/adrianludum/training-status.git) |
 | Last commit | 2026-12-09T12:06:53Z — Admin: change a pending coach invite's access before it's accepted |
