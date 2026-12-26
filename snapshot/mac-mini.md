@@ -1,5 +1,5 @@
 # Mac mini snapshot
-*Generated: 2026-12-26T12:51:44Z*
+*Generated: 2026-12-26T13:51:52Z*
 *Host: Adrians-Mac-mini*
 *Scan root: /Users/adriancassidyhome/Projects*
 *Repos found: 39*
@@ -262,18 +262,18 @@
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 11 |
-| Untracked | 4 |
+| Uncommitted | 1 |
+| Untracked | 1 |
 | Unpushed | claude/loving-hofstadter-e0b73f: 1 ahead; claude/phase3-doubling: 2 ahead; claude/phase4-clubs: 3 ahead; claude/phase5-blades: 4 ahead; claude/phase6-infographic: 5 ahead; claude/phase7-timetable: 6 ahead; claude/phase8-cleanup: 8 ahead; claude/priceless-noyce-cbb329: 2 ahead; claude/suspicious-brown-823146: 1 ahead; design/01-foundation: 1 ahead; design/02-onboarding-reskin: no upstream; design/11-timetable-body-redesign: 1 ahead; design/18-inbox-compose-settings-polish: 4 ahead; design/20-per-competition-sender-email: 1 ahead |
 | Remote | origin (https://github.com/adrianludum/ludum-event.git) |
-| Last commit | 2026-06-16T08:12:12+01:00 — feat(messages): add Cc/Bcc loop-in for targeted coach emails |
+| Last commit | 2026-12-26T13:32:00Z — Fix type error in tshirt test that blocked the build |
 
 ## ludum-outreach
 
 | Fact | Value |
 | --- | --- |
 | Branch | main |
-| Uncommitted | 2 |
+| Uncommitted | 3 |
 | Untracked | 11 |
 | Unpushed | docs/session-2026-03-20: no upstream; feature/auto-scheduler-and-phase-improvements: 1 ahead; feature/phase-manual-send: no upstream |
 | Remote | origin (https://github.com/adrianludum/Campaign_CRM.git) |
@@ -343,7 +343,7 @@
 | Untracked | 1 |
 | Unpushed | none |
 | Remote | origin (https://github.com/adrianludum/Mission-control.git) |
-| Last commit | 2026-12-26T11:51:42Z — reporter: snapshot 2026-12-26T11:51:36Z |
+| Last commit | 2026-12-26T12:51:50Z — reporter: snapshot 2026-12-26T12:51:44Z |
 
 ## new-ludum
 
